@@ -1,0 +1,3 @@
+/home/cyber-security/Documents/Program/cpp/for_git/build/CMakeFiles/file.dir
+/home/cyber-security/Documents/Program/cpp/for_git/build/CMakeFiles/edit_cache.dir
+/home/cyber-security/Documents/Program/cpp/for_git/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/cyber-security/Documents/Program/cpp/for_git/build",
+  "command": "/usr/bin/g++   -g -o CMakeFiles/file.dir/25.11.2026.cpp.o -c /home/cyber-security/Documents/Program/cpp/for_git/25.11.2026.cpp",
+  "file": "/home/cyber-security/Documents/Program/cpp/for_git/25.11.2026.cpp",
+  "output": "CMakeFiles/file.dir/25.11.2026.cpp.o"
+}
+]
