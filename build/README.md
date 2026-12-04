@@ -1,1 +1,1 @@
-# SuperApp v2.0 (Backend)
+#SuperApp v2.0 (Frontend)
