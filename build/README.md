@@ -1,1 +1,1 @@
-# My Practice
+# SuperApp v2.0 (Frontend)
