@@ -1,1 +1,1 @@
-# Super App v2.0 (Backend)
+# Super App v2.0 (Fullstack)
