@@ -1,1 +1,1 @@
-#SuperApp v2.0 (Frontend)
+# Super App v2.0 (Fullstack)
